@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css">
+    <title>MarkdownConventer</title>
+    <style>
+        div.myInvisibleDiv {
+            overflow: hidden;
+            visibility: hidden;
+            height: 0;
+            width: 0;
+            margin-bottom: 30px;
+        }
+    </style>
+    <script src="https://unpkg.com/showdown@1.9.1/dist/showdown.min.js"></script>
+</head>
+<body>
+<div class="jumbotron text-center" style="margin-bottom:0">
+    <h2>MarkdownConverter</h2>
+    <form method="post" onsubmit="return false">
+        <div class="btn-group">
+            <input type="file" onchange="showFile()" class="btn btn-dark">
+            <script src="uploadButton.js"></script>
+            <div class="myInvisibleDiv" id="show-text"></div>
+            <button type="button" id="btn" onclick="CopyDivsToTextArea();" class="btn btn-dark" >Upload</button>
+        </div>
+        <div class="jumbotron align-text-bottom" style="margin-bottom:0">
+            <label>
+                <textarea class="table-success text-black" cols="50" rows="16" name="input" id="input" placeholder="Insert text here"></textarea>
+            </label>
+            <label>
+            <textarea class="table-success text-black" cols="50" rows="16" id="output" readonly>
+
+            </textarea>
+
+            </label>
+        </div>
+            <div class="jumbotron align-text-bottom" style="margin-bottom:0">
+                <button id="btn3" class="btn btn-dark">Convert Html<script src=makeMarkdown.js>
+                </script></button>
+                <button id="btn4" class="btn btn-dark">Convert Markdown<script src=makeHtml.js>
+                </script></button>
+                <button onclick="handleClick()" class="btn btn-dark">Copy<script src="copyButton.js"></script></button>
+            </div>
+    </form>
+</div>
+<script src="copyDiv.js"></script>
+<script src="copyDiv2.js"></script>
+</body>
+</html>
+
